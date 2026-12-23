@@ -6,7 +6,7 @@ Ich bin ein 15-jähriger Entwickler aus Deutschland mit Fokus auf KI, Softwareen
 
 ## Meine besten Projekte:
 
-* **CHAPPiE**: Experimentelle lokale KI-Architektur mit Gedächtnis, Emotionen, Reasoning und autonomem Lernen. [Code](https://github.com/017pixel/CHAPPiE)
+* **CHAPPiE Activation Steering**: Mein aktuelles Forschungsprojekt zu Activation Steering in lokalen LLMs, für Jugend forscht 2027. Das alte CHAPPiE-Experiment ist veraltet und nur noch ein Legacy-Lernprojekt. [Code](https://github.com/017pixel/chappie-activation-steering)
 * **DailyQuest** (altes Projekt): Gamifizierte Fitness-PWA. 1. Platz bei Jugend forscht Regional + Sonderpreis Digitalisierung. [Code](https://github.com/017pixel/DailyQuest) · [PWA](https://017pixel.github.io/DailyQuest/)
 * **DailyQuest Next**: **Neues** DailyQuest. Besseres Design, Cloud Sync, optimierter, eins meiner Main Projekte momentan. [Landingpage](https://dailyquest-next.vercel.app/landing-page) · [PWA](https://dailyquest-next.vercel.app/)
 * **Wrapt**: Selbst gehostete Remote-Development-Workbench für Projekte, Terminals, Editoren und Coding-Agents. [Code](https://github.com/017pixel/Wrapt)
